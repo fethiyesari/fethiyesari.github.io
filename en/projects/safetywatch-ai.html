@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafetyWatch AI · Fethiye Sarı</title>
+  <meta name="description" content="Real-time workplace safety monitoring that spots missing helmets, missing vests and worker falls on camera.">
+  <link rel="canonical" href="https://fethiyesari.github.io/en/projects/safetywatch-ai.html">
+  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/en/projects/safetywatch-ai.html">
+  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/projects/safetywatch-ai.html">
+  <link rel="alternate" hreflang="x-default" href="https://fethiyesari.github.io/projects/safetywatch-ai.html">
+  <meta name="theme-color" content="#f1dce1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2a1a20" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="hero hero--project">
+    <div class="container">
+      <div class="topbar mono">
+        <a href="../">← All projects</a>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="./safetywatch-ai.html" aria-current="true" lang="en">EN</a>
+          <a href="../../projects/safetywatch-ai.html" lang="tr" hreflang="tr">TR</a>
+        </nav>
+      </div>
+      <p class="project-tag mono muted">Graduation project</p>
+      <div class="title-row">
+        <img class="project-icon" src="../../assets/img/logos/safetywatch-ai.webp" alt="" width="56" height="56">
+        <h1>SafetyWatch AI</h1>
+      </div>
+      <p class="intro">Real-time workplace safety monitoring that spots missing helmets, missing vests and worker falls on camera.</p>
+    </div>
+  </header>
+
+  <main class="container" id="content">
+    <div class="gallery">
+      <video src="../../assets/video/safetywatch-ai.mp4" poster="../../assets/img/safetywatch-ai/poster.webp" controls muted playsinline loop preload="none" aria-label="SafetyWatch AI dashboard walkthrough (sample data)"></video>
+      <img src="../../assets/img/safetywatch-ai/1.webp" alt="Dashboard with violations from the last seven days (sample data)" width="1080" height="1350" loading="lazy">
+      <img src="../../assets/img/safetywatch-ai/2.webp" alt="Violation records with filters and review status (sample data)" width="1080" height="1350" loading="lazy">
+      <img src="../../assets/img/safetywatch-ai/3.webp" alt="Report with charts by type and camera (sample data)" width="1080" height="1350" loading="lazy">
+    </div>
+
+    <div class="case">
+      <aside class="case-meta">
+        <h2>Technologies</h2>
+        <ul>
+          <li>YOLOv11</li>
+          <li>Python (FastAPI)</li>
+          <li>PostgreSQL</li>
+          <li>React 19</li>
+          <li>Flutter</li>
+          <li>Supabase</li>
+          <li>WebSocket</li>
+          <li>Firebase Cloud Messaging</li>
+          <li>Docker</li>
+          <li>Render</li>
+        </ul>
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://github.com/ibrahimbinbuga/SafetyWatchAI" rel="noopener">Source code ↗</a></li>
+          <li><a href="https://github.com/ibrahimbinbuga/SafetyWatchAI/commits?author=fethiyesari" rel="noopener">My commits ↗</a></li>
+        </ul>
+        <h2>Status</h2>
+        <ul>
+          <li>Graduation project, 2026</li>
+          <li>Team of three</li>
+          <li>Screens show sample data</li>
+        </ul>
+      </aside>
+
+      <article class="case-body">
+        <h2>Overview</h2>
+        <p>SafetyWatch AI watches camera streams with YOLO models and spots missing helmets, missing safety vests and worker falls. Every violation is saved and shown to safety staff in real time, and they review violations and export reports from a web dashboard. We built it as a team of three for our graduation project.</p>
+
+        <h2>My part</h2>
+        <ul>
+          <li>Built the web dashboard pages and redesigned the main dashboard around real data, with support for running PPE and fall detection models side by side</li>
+          <li>Built the reporting page with PDF, CSV and Excel export, multi-select filters, and filters that adapt to the models assigned to a company</li>
+          <li>Added scheduled end-of-day e-mail reports and moved report generation into a shared service</li>
+          <li>Designed a detection priority system that sets how often each camera runs detection, to keep the database from filling up</li>
+          <li>Built camera and model management, company selection for system admins, and authenticated camera streaming</li>
+          <li>Connected notification settings to the API and wrote the setup guide</li>
+        </ul>
+
+        <h2>How it works</h2>
+        <ul>
+          <li>Webcam or RTSP cameras are processed with YOLO and can be watched live in the browser</li>
+          <li>Each company has its own cameras, models, users and violations, with role-based access and JWT-protected APIs</li>
+          <li>Violations move through pending, reviewed and resolved</li>
+          <li>New violations reach the dashboard over WebSocket and phones through Firebase Cloud Messaging</li>
+        </ul>
+      </article>
+    </div>
+
+    <nav class="next-project mono" aria-label="Next project">
+      <span class="muted">Next project</span>
+      <a href="ebru.html">Ebru →</a>
+    </nav>
+  </main>
+</body>
+</html>

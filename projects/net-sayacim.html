@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Net Sayacım · Fethiye Sarı</title>
-  <meta name="description" content="Exam score and statistics tracking for students preparing for university entrance exams.">
+  <meta name="description" content="Sınava hazırlanan öğrenciler için net ve istatistik takibi.">
   <link rel="canonical" href="https://fethiyesari.github.io/projects/net-sayacim.html">
-  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/projects/net-sayacim.html">
-  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/tr/projects/net-sayacim.html">
+  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/en/projects/net-sayacim.html">
+  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/projects/net-sayacim.html">
   <link rel="alternate" hreflang="x-default" href="https://fethiyesari.github.io/projects/net-sayacim.html">
   <meta name="theme-color" content="#f1dce1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#2a1a20" media="(prefers-color-scheme: dark)">
@@ -18,75 +18,79 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
+  <a class="skip-link" href="#content">İçeriğe geç</a>
 
   <header class="hero hero--project">
     <div class="container">
       <div class="topbar mono">
-        <a href="../">← All projects</a>
-        <nav class="lang-switch" aria-label="Language">
-          <a href="./net-sayacim.html" aria-current="true" lang="en">EN</a>
-          <a href="../tr/projects/net-sayacim.html" lang="tr" hreflang="tr">TR</a>
+        <a href="../">← Tüm projeler</a>
+        <nav class="lang-switch" aria-label="Dil">
+          <a href="../en/projects/net-sayacim.html" lang="en" hreflang="en">EN</a>
+          <a href="./net-sayacim.html" aria-current="true" lang="tr">TR</a>
         </nav>
       </div>
       <p class="project-tag mono muted">App Store · Google Play</p>
-      <h1>Net Sayacım</h1>
-      <p class="intro">Exam score and statistics tracking for students preparing for university entrance exams.</p>
+      <div class="title-row">
+        <img class="project-icon" src="../assets/img/logos/net-sayacim.webp" alt="" width="56" height="56">
+        <h1>Net Sayacım</h1>
+      </div>
+      <p class="intro">Sınava hazırlanan öğrenciler için net ve istatistik takibi.</p>
     </div>
   </header>
 
   <main class="container" id="content">
-    <div class="project-media project-media--large" aria-hidden="true">
-      <span class="shot shot--phone">screenshot</span>
-      <span class="shot shot--phone">screenshot</span>
-      <span class="shot shot--phone">screenshot</span>
+    <div class="gallery">
+      <video src="../assets/video/net-sayacim.mp4" poster="../assets/img/net-sayacim/poster.webp" controls muted playsinline loop preload="none" aria-label="Net Sayacım tanıtım videosu"></video>
+      <img src="../assets/img/net-sayacim/1.webp" alt="Sınav geri sayımı ve konu takibi olan ana ekran" width="1080" height="1350" loading="lazy">
+      <img src="../assets/img/net-sayacim/2.webp" alt="Denemeler listesi ve gelişim grafiği" width="1080" height="1350" loading="lazy">
+      <img src="../assets/img/net-sayacim/3.webp" alt="Konu durumu ekranı" width="1080" height="1350" loading="lazy">
     </div>
 
     <div class="case">
       <aside class="case-meta">
-        <h2>Technologies</h2>
+        <h2>Teknolojiler</h2>
         <ul>
           <li>Flutter</li>
           <li>Go</li>
           <li>Firebase</li>
         </ul>
-        <h2>Links</h2>
+        <h2>Bağlantılar</h2>
         <ul>
           <li><a href="https://apps.apple.com/tr/app/net-sayac%C4%B1m-s%C4%B1nav-takibi/id6783307079" rel="noopener">App Store ↗</a></li>
           <li><a href="https://play.google.com/store/apps/details?id=com.if22software.net_sayacim" rel="noopener">Google Play ↗</a></li>
         </ul>
-        <h2>Status</h2>
+        <h2>Durum</h2>
         <ul>
-          <li>Live on the App Store and Google Play</li>
+          <li>App Store ve Google Play'de yayında</li>
         </ul>
       </aside>
 
       <article class="case-body">
-        <h2>Overview</h2>
-        <p>Net Sayacım helps students preparing for exams track their net scores and see their progress at a glance. I built it with Flutter and Go and released it on both stores.</p>
+        <h2>Genel bakış</h2>
+        <p>Net Sayacım, TYT, AYT, KPSS ve ALES sınavlarına hazırlanan öğrenciler için net takip ve deneme analiz uygulaması. Flutter ve Go ile geliştirip iki mağazada da yayına aldım.</p>
 
-        <h2>What I built</h2>
+        <h2>Ne yaptım</h2>
         <ul>
-          <li>The mobile app in Flutter</li>
-          <li>The backend in Go, with Firebase</li>
-          <li>Android build, testing and release, end to end</li>
-          <li>Release on the App Store and Google Play</li>
+          <li>Flutter ile mobil uygulama</li>
+          <li>Go ve Firebase ile backend</li>
+          <li>Android build, test ve dağıtım süreçlerinin uçtan uca yönetimi</li>
+          <li>App Store ve Google Play yayın süreçleri</li>
         </ul>
 
-        <h2>The story</h2>
-        <div class="draft-note">
-          <p>Draft: this section will be written in my own words. Questions it should answer:</p>
-          <ul>
-            <li>Why did you choose Go for the backend?</li>
-            <li>How do you calculate and present the statistics?</li>
-            <li>What did you learn from releasing on both stores?</li>
-          </ul>
-        </div>
+        <h2>Öne çıkanlar</h2>
+        <ul>
+          <li>Ders ders doğru, yanlış ve boş girilince net puanı ve TYT/AYT tahmini otomatik hesaplanıyor</li>
+          <li>Zayıf konuları gösteren konu bazlı analiz</li>
+          <li>Deneme denemeye net değişimini gösteren gelişim grafikleri</li>
+          <li>Çözülemeyen soruların fotoğrafla konusuna göre kaydedilmesi</li>
+          <li>Başarım rozetleri ve çalışma hatırlatıcıları</li>
+          <li>Reklamları kaldıran ve sınırsız fotoğraflı soru sunan Pro üyelik</li>
+        </ul>
       </article>
     </div>
 
-    <nav class="next-project mono" aria-label="Next project">
-      <span class="muted">Next project</span>
+    <nav class="next-project mono" aria-label="Sonraki proje">
+      <span class="muted">Sonraki proje</span>
       <a href="safetywatch-ai.html">SafetyWatch AI →</a>
     </nav>
   </main>

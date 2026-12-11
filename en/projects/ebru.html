@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebru · Fethiye Sarı</title>
+  <meta name="description" content="Traditional Turkish paper marbling in the browser: drop paint on water, shape it with an awl and a comb, and take a print.">
+  <link rel="canonical" href="https://fethiyesari.github.io/en/projects/ebru.html">
+  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/en/projects/ebru.html">
+  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/projects/ebru.html">
+  <link rel="alternate" hreflang="x-default" href="https://fethiyesari.github.io/projects/ebru.html">
+  <meta name="theme-color" content="#f1dce1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2a1a20" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="hero hero--project">
+    <div class="container">
+      <div class="topbar mono">
+        <a href="../">← All projects</a>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="./ebru.html" aria-current="true" lang="en">EN</a>
+          <a href="../../projects/ebru.html" lang="tr" hreflang="tr">TR</a>
+        </nav>
+      </div>
+      <p class="project-tag mono muted">Web · open source</p>
+      <div class="title-row">
+        <img class="project-icon" src="../../assets/img/logos/ebru.webp" alt="" width="56" height="56">
+        <h1>Ebru</h1>
+      </div>
+      <p class="intro">Traditional Turkish paper marbling in the browser: drop paint on water, shape it with an awl and a comb, and take a print.</p>
+    </div>
+  </header>
+
+  <main class="container" id="content">
+    <div class="gallery">
+      <video src="../../assets/video/ebru.mp4" poster="../../assets/img/ebru/poster.webp" controls muted playsinline loop preload="none" aria-label="Ebru promo video"></video>
+      <img src="../../assets/img/ebru/1.webp" alt="A finished marbled print with a spiral pattern" width="1080" height="1350" loading="lazy">
+      <img src="../../assets/img/ebru/2.webp" alt="The studio with the tank, eight paints and the tools" width="1080" height="1350" loading="lazy">
+      <img src="../../assets/img/ebru/3.webp" alt="A poppy print lifted from the water" width="1080" height="1350" loading="lazy">
+    </div>
+
+    <div class="case">
+      <aside class="case-meta">
+        <h2>Technologies</h2>
+        <ul>
+          <li>JavaScript</li>
+          <li>WebGL</li>
+          <li>No dependencies</li>
+        </ul>
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://fethiyesari.github.io/ebru/" rel="noopener">Open the studio ↗</a></li>
+          <li><a href="https://github.com/fethiyesari/ebru" rel="noopener">Source code ↗</a></li>
+        </ul>
+        <h2>Status</h2>
+        <ul>
+          <li>Live on the web</li>
+          <li>Open source, MIT licence</li>
+        </ul>
+      </aside>
+
+      <article class="case-body">
+        <h2>Overview</h2>
+        <p>Ebru is the centuries-old Turkish art of marbling: paint floats on thickened water, is drawn into shapes with a brush, an awl and a comb, and is lifted onto a sheet of paper. This project recreates that ritual in the browser, from the drops falling and spreading to the paper being unrolled, soaked and turned over.</p>
+
+        <h2>What I built</h2>
+        <ul>
+          <li>A paint model where every drop is a polygon on the water, so edges stay crisp however far the paint is stretched</li>
+          <li>New drops push older paint outward while keeping its area, so colours thin into rings as they do in a real tray</li>
+          <li>Awl and comb tools that move the paint with a divergence-free flow; paint flows around the tip and follows it</li>
+          <li>Adaptive refinement that adds and removes outline points as the paint stretches, and bakes very detailed patterns into an image on the GPU</li>
+          <li>A paper roll that soaks up the pattern and turns over to reveal a mirrored print, saved as PNG or JPG or shared</li>
+          <li>Undo and redo for every step, including taking a print</li>
+        </ul>
+
+        <h2>In the studio</h2>
+        <ul>
+          <li>Eight earth and mineral colours, each in its own jar</li>
+          <li>Brush, single drop, awl and comb, with one slider for size, stroke width or tine spacing</li>
+          <li>Clearing the tank draws a strip of newspaper across the water, the way marblers skim their trays</li>
+        </ul>
+      </article>
+    </div>
+
+    <nav class="next-project mono" aria-label="Next project">
+      <span class="muted">Next project</span>
+      <a href="hibi.html">Hibi 日々 →</a>
+    </nav>
+  </main>
+</body>
+</html>

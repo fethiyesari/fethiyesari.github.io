@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hibi 日々 · Fethiye Sarı</title>
-  <meta name="description" content="A digital planner that feels like turning the pages of a real one.">
+  <meta name="description" content="Gerçek bir ajandanın sayfalarını çevirir gibi hissettiren dijital ajanda.">
   <link rel="canonical" href="https://fethiyesari.github.io/projects/hibi.html">
-  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/projects/hibi.html">
-  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/tr/projects/hibi.html">
+  <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/en/projects/hibi.html">
+  <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/projects/hibi.html">
   <link rel="alternate" hreflang="x-default" href="https://fethiyesari.github.io/projects/hibi.html">
   <meta name="theme-color" content="#f1dce1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#2a1a20" media="(prefers-color-scheme: dark)">
@@ -18,33 +18,37 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
+  <a class="skip-link" href="#content">İçeriğe geç</a>
 
   <header class="hero hero--project">
     <div class="container">
       <div class="topbar mono">
-        <a href="../">← All projects</a>
-        <nav class="lang-switch" aria-label="Language">
-          <a href="./hibi.html" aria-current="true" lang="en">EN</a>
-          <a href="../tr/projects/hibi.html" lang="tr" hreflang="tr">TR</a>
+        <a href="../">← Tüm projeler</a>
+        <nav class="lang-switch" aria-label="Dil">
+          <a href="../en/projects/hibi.html" lang="en" hreflang="en">EN</a>
+          <a href="./hibi.html" aria-current="true" lang="tr">TR</a>
         </nav>
       </div>
       <p class="project-tag mono muted">App Store</p>
-      <h1>Hibi 日々</h1>
-      <p class="intro">A digital planner that feels like turning the pages of a real one.</p>
+      <div class="title-row">
+        <img class="project-icon" src="../assets/img/logos/hibi.webp" alt="" width="56" height="56">
+        <h1>Hibi 日々</h1>
+      </div>
+      <p class="intro">Gerçek bir ajandanın sayfalarını çevirir gibi hissettiren dijital ajanda.</p>
     </div>
   </header>
 
   <main class="container" id="content">
-    <div class="project-media project-media--large" aria-hidden="true">
-      <span class="shot shot--phone">screenshot</span>
-      <span class="shot shot--phone">screenshot</span>
-      <span class="shot shot--phone">screenshot</span>
+    <div class="gallery">
+      <video src="../assets/video/hibi.mp4" poster="../assets/img/hibi/poster.webp" controls muted playsinline loop preload="none" aria-label="Hibi tanıtım videosu"></video>
+      <img src="../assets/img/hibi/1.webp" alt="Yeni 2027 ajandası için kapak seçimi" width="1080" height="1350" loading="lazy">
+      <img src="../assets/img/hibi/2.webp" alt="Özel günler ve yapılacaklarla aylık takvim sayfası" width="1080" height="1350" loading="lazy">
+      <img src="../assets/img/hibi/3.webp" alt="Apple Pencil ile yazılmış haftalık sayfa" width="1080" height="1350" loading="lazy">
     </div>
 
     <div class="case">
       <aside class="case-meta">
-        <h2>Technologies</h2>
+        <h2>Teknolojiler</h2>
         <ul>
           <li>Flutter</li>
           <li>Riverpod</li>
@@ -53,43 +57,42 @@
           <li>PostgreSQL</li>
           <li>RevenueCat</li>
         </ul>
-        <h2>Links</h2>
+        <h2>Bağlantılar</h2>
         <ul>
           <li><a href="https://apps.apple.com/tr/app/hibi-%E6%97%A5%E3%80%85-dijital-ajanda/id6825963069" rel="noopener">App Store ↗</a></li>
         </ul>
-        <h2>Status</h2>
+        <h2>Durum</h2>
         <ul>
-          <li>Live on the App Store</li>
+          <li>App Store'da yayında</li>
+          <li>iPhone ve iPad</li>
         </ul>
       </aside>
 
       <article class="case-body">
-        <h2>Overview</h2>
-        <p>Hibi (日々, “days” in Japanese) is an aesthetic digital planner. I built it end to end, from the Flutter app to the backend, cloud sync and subscriptions, and published it on the App Store.</p>
+        <h2>Genel bakış</h2>
+        <p>Hibi (日々, Japoncada “günler”), sayfalarını parmağınla çevirdiğin, kalemle yazıp çizdiğin, kapağını ve kâğıdını kendin seçtiğin bir dijital ajanda. Flutter uygulamasından backend'e, bulut senkronizasyonundan abonelik sistemine kadar uçtan uca geliştirip App Store'da yayına aldım.</p>
 
-        <h2>What I built</h2>
+        <h2>Ne yaptım</h2>
         <ul>
-          <li>The mobile app in Flutter, with Riverpod for state management</li>
-          <li>Cloud sync across devices with Firebase</li>
-          <li>A subscription system with RevenueCat</li>
-          <li>A backend in Python (FastAPI) with PostgreSQL</li>
-          <li>App Store release</li>
+          <li>Flutter ile mobil uygulama, durum yönetimi için Riverpod</li>
+          <li>Apple, Google ya da e-posta ile giriş ve Firebase ile cihazlar arası bulut senkronizasyonu</li>
+          <li>RevenueCat ile abonelik altyapısı</li>
+          <li>Python (FastAPI) ve PostgreSQL ile backend</li>
         </ul>
 
-        <h2>The story</h2>
-        <div class="draft-note">
-          <p>Draft: this section will be written in my own words. Questions it should answer:</p>
-          <ul>
-            <li>How did you build the page-turning feel?</li>
-            <li>What was the hardest part of setting up subscriptions?</li>
-            <li>What feedback have users given you?</li>
-          </ul>
-        </div>
+        <h2>Öne çıkanlar</h2>
+        <ul>
+          <li>Sayfalar çevrilirken kâğıt gibi kıvrılıyor, iki parmakla kıstırınca yelpaze gibi açılıp istenen aya gidiliyor</li>
+          <li>Kalem, kurşun kalem, fosforlu kalem, silgi, cetvel ve kement; Apple Pencil ile basınç ve eğim desteği</li>
+          <li>Yıllık, aylık ve haftalık sayfalar, alışkanlık takibi, okuma ve izleme listeleri, vision board</li>
+          <li>Çıkartmalar, washi bantlar, el yazısı görünümlü notlar ve polaroid çerçeveli fotoğraflar</li>
+          <li>iPhone'da başlanan sayfaya iPad'de devam edilebiliyor</li>
+        </ul>
       </article>
     </div>
 
-    <nav class="next-project mono" aria-label="Next project">
-      <span class="muted">Next project</span>
+    <nav class="next-project mono" aria-label="Sonraki proje">
+      <span class="muted">Sonraki proje</span>
       <a href="net-sayacim.html">Net Sayacım →</a>
     </nav>
   </main>
