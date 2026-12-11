@@ -140,7 +140,7 @@ a:hover {
 
 .hero h1 {
   margin-top: 40px;
-  font-size: 52px;
+  font-size: 38px;
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1;
@@ -198,6 +198,33 @@ main {
 
 .project-card:hover h3 {
   color: var(--accent);
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.store-badge {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 7px;
+  transition: opacity 0.2s;
+}
+
+.store-badge:hover {
+  opacity: 0.8;
+}
+
+.store-badge img {
+  height: 40px;
+  width: auto;
+}
+
+.case-meta .store-badge-item {
+  margin-bottom: 8px;
 }
 
 .project-icon {
@@ -361,10 +388,6 @@ main {
   margin-top: 4px;
 }
 
-.cv-link {
-  margin-top: 20px;
-}
-
 /* Project pages */
 
 .hero--project {
@@ -518,7 +541,7 @@ main {
 
   .hero h1 {
     margin-top: 32px;
-    font-size: 40px;
+    font-size: 30px;
   }
 
   .project-grid,

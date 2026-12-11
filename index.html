@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fethiye Sarı · Yazılım Mühendisi</title>
-  <meta name="description" content="Fethiye Sarı, App Store ve Google Play'de yayınlanan uygulamalar geliştiren, mobil ve backend odaklı bir yazılım mühendisi.">
+  <meta name="description" content="Fethiye Sarı, mobil uygulamalardan backend servislerine, web panellerinden görüntü işlemeye kadar yazılımın farklı alanlarında ürün geliştiren bir yazılım mühendisi.">
   <link rel="canonical" href="https://fethiyesari.github.io/">
   <link rel="alternate" hreflang="en" href="https://fethiyesari.github.io/en/">
   <link rel="alternate" hreflang="tr" href="https://fethiyesari.github.io/">
@@ -16,9 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/fairy-dust.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#projeler">Projelere geç</a>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
 
   <header class="hero">
     <div class="container">
@@ -35,58 +36,14 @@
       </div>
       <h1>Fethiye Sarı</h1>
       <p class="role mono">Yazılım Mühendisi</p>
-      <p class="intro">Mobil ve backend odaklı bir yazılım mühendisiyim. Aşağıda App Store ve Google Play'de yayınladığım uygulamalar ve üzerinde çalıştığım projeler var.</p>
+      <p class="intro">Mobil uygulamalardan backend servislerine, web panellerinden görüntü işleme modellerine kadar yazılımın farklı alanlarında ürün geliştiriyorum. Aşağıda deneyimlerim ve App Store ile Google Play'de yayınladığım uygulamalar dahil projelerim var.</p>
     </div>
   </header>
 
-  <main class="container">
-    <section class="section" id="projeler" aria-labelledby="projeler-baslik">
-      <h2 class="section-title" id="projeler-baslik">Projeler</h2>
-
-      <div class="project-grid">
-        <a class="project-card" href="projects/hibi.html">
-          <img class="project-icon" src="assets/img/logos/hibi.webp" alt="" width="72" height="72">
-          <p class="project-tag mono muted">App Store</p>
-          <h3>Hibi 日々</h3>
-          <p class="project-summary">Gerçek bir ajandanın sayfalarını çevirir gibi hissettiren dijital ajanda.</p>
-          <p class="project-tech mono muted">Flutter · Riverpod · Firebase · FastAPI · PostgreSQL · RevenueCat</p>
-          <span class="project-more mono">Projeyi incele →</span>
-        </a>
-        <a class="project-card" href="projects/net-sayacim.html">
-          <img class="project-icon" src="assets/img/logos/net-sayacim.webp" alt="" width="72" height="72">
-          <p class="project-tag mono muted">App Store · Google Play</p>
-          <h3>Net Sayacım</h3>
-          <p class="project-summary">Sınava hazırlanan öğrenciler için net ve istatistik takibi.</p>
-          <p class="project-tech mono muted">Flutter · Go · Firebase</p>
-          <span class="project-more mono">Projeyi incele →</span>
-        </a>
-        <a class="project-card" href="projects/safetywatch-ai.html">
-          <img class="project-icon" src="assets/img/logos/safetywatch-ai.webp" alt="" width="72" height="72">
-          <p class="project-tag mono muted">Bitirme projesi</p>
-          <h3>SafetyWatch AI</h3>
-          <p class="project-summary">Kamera görüntüsünde baretsiz, yeleksiz ya da düşen işçiyi gerçek zamanlı yakalayan iş güvenliği sistemi.</p>
-          <p class="project-tech mono muted">YOLOv11 · FastAPI · PostgreSQL · React 19 · Flutter · Docker</p>
-          <span class="project-more mono">Projeyi incele →</span>
-        </a>
-        <a class="project-card" href="projects/ebru.html">
-          <img class="project-icon" src="assets/img/logos/ebru.webp" alt="" width="72" height="72">
-          <p class="project-tag mono muted">Web · açık kaynak</p>
-          <h3>Ebru</h3>
-          <p class="project-summary">Tarayıcıda geleneksel ebru sanatı: suya boya damlat, bizle ve tarakla şekillendir, kâğıda bas.</p>
-          <p class="project-tech mono muted">JavaScript · WebGL</p>
-          <span class="project-more mono">Projeyi incele →</span>
-        </a>
-      </div>
-
-      <div class="upcoming">
-        <span><img src="assets/img/logos/checkmybite.webp" alt="" width="28" height="28"><span><strong>CheckMyBite</strong> <span class="muted">· Yemeğinin fotoğrafını çek, içinde ne olduğunu gör.</span></span></span>
-        <span class="mono muted">yakında</span>
-      </div>
-    </section>
-
+  <main class="container" id="icerik">
     <section class="section" aria-labelledby="hakkimda-baslik">
       <h2 class="section-title" id="hakkimda-baslik">Hakkımda</h2>
-      <p class="about-text">Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği bölümünden %100 İngilizce eğitimle mezun oldum. Flutter, Python, Go, React, PostgreSQL ve Docker ile uçtan uca ürün geliştiriyorum. Uygulamalarımı bir arkadaşımla birlikte, iki kişilik bağımsız stüdyomuz <a href="https://if22software.github.io" rel="noopener">IF22Software</a> adıyla yayınlıyoruz.</p>
+      <p class="about-text">Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği bölümünden %100 İngilizce eğitimle mezun oldum. Flutter, Python, Go, React, PostgreSQL ve Docker ile ürünleri baştan sona geliştirme deneyimim var. Ekip içinde çalışarak App Store ve Google Play'de yayınlanan uygulamalar geliştirdim; bu uygulamaları bir arkadaşımla birlikte kurduğumuz iki kişilik bağımsız stüdyo <a href="https://if22software.github.io" rel="noopener">IF22Software</a> adıyla yayınlıyoruz. Tek bir teknolojiye bağlı kalmadan, yazılımın farklı alanlarında çözüm üretebilen bir mühendis olmayı hedefliyorum.</p>
 
       <h3 class="about-subtitle">Deneyim</h3>
       <ul class="entries">
@@ -124,8 +81,65 @@
           </div>
         </li>
       </ul>
+    </section>
 
-      <h3 class="about-subtitle">Eğitim</h3>
+    <section class="section" id="projeler" aria-labelledby="projeler-baslik">
+      <h2 class="section-title" id="projeler-baslik">Projeler</h2>
+
+      <div class="project-grid">
+        <div class="project-item">
+          <a class="project-card" href="projects/hibi.html">
+            <img class="project-icon" src="assets/img/logos/hibi.webp" alt="" width="72" height="72">
+            <p class="project-tag mono muted">iOS uygulaması · yayında</p>
+            <h3>Hibi 日々</h3>
+            <p class="project-summary">Gerçek bir ajandanın sayfalarını çevirir gibi hissettiren dijital ajanda.</p>
+            <p class="project-tech mono muted">Flutter · Riverpod · Firebase · FastAPI · PostgreSQL · RevenueCat</p>
+            <span class="project-more mono">Projeyi incele →</span>
+          </a>
+          <p class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/tr/app/hibi-%E6%97%A5%E3%80%85-dijital-ajanda/id6825963069" rel="noopener"><img src="assets/img/badges/app-store.svg" alt="App Store'dan indirin" width="120" height="40"></a>
+          </p>
+        </div>
+        <div class="project-item">
+          <a class="project-card" href="projects/net-sayacim.html">
+            <img class="project-icon" src="assets/img/logos/net-sayacim.webp" alt="" width="72" height="72">
+            <p class="project-tag mono muted">iOS ve Android · yayında</p>
+            <h3>Net Sayacım</h3>
+            <p class="project-summary">Sınava hazırlanan öğrenciler için net ve istatistik takibi.</p>
+            <p class="project-tech mono muted">Flutter · Go · Firebase</p>
+            <span class="project-more mono">Projeyi incele →</span>
+          </a>
+          <p class="store-badges">
+            <a class="store-badge" href="https://apps.apple.com/tr/app/net-sayac%C4%B1m-s%C4%B1nav-takibi/id6783307079" rel="noopener"><img src="assets/img/badges/app-store.svg" alt="App Store'dan indirin" width="120" height="40"></a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.if22software.net_sayacim" rel="noopener"><img src="assets/img/badges/google-play.png" alt="Google Play'den alın" width="135" height="40"></a>
+          </p>
+        </div>
+        <a class="project-card" href="projects/safetywatch-ai.html">
+          <img class="project-icon" src="assets/img/logos/safetywatch-ai.webp" alt="" width="72" height="72">
+          <p class="project-tag mono muted">Bitirme projesi</p>
+          <h3>SafetyWatch AI</h3>
+          <p class="project-summary">Kamera görüntüsünde baretsiz, yeleksiz ya da düşen işçiyi gerçek zamanlı yakalayan iş güvenliği sistemi.</p>
+          <p class="project-tech mono muted">YOLOv11 · FastAPI · PostgreSQL · React 19 · Flutter · Docker</p>
+          <span class="project-more mono">Projeyi incele →</span>
+        </a>
+        <a class="project-card" href="projects/ebru.html">
+          <img class="project-icon" src="assets/img/logos/ebru.webp" alt="" width="72" height="72">
+          <p class="project-tag mono muted">Web · açık kaynak</p>
+          <h3>Ebru</h3>
+          <p class="project-summary">Tarayıcıda geleneksel ebru sanatı: suya boya damlat, bizle ve tarakla şekillendir, kâğıda bas.</p>
+          <p class="project-tech mono muted">JavaScript · WebGL</p>
+          <span class="project-more mono">Projeyi incele →</span>
+        </a>
+      </div>
+
+      <div class="upcoming">
+        <span><img src="assets/img/logos/checkmybite.webp" alt="" width="28" height="28"><span><strong>CheckMyBite</strong> <span class="muted">· Yemeğinin fotoğrafını çek, içinde ne olduğunu gör.</span></span></span>
+        <span class="mono muted">yakında</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="egitim-baslik">
+      <h2 class="section-title" id="egitim-baslik">Eğitim</h2>
       <ul class="entries">
         <li class="entry">
           <p class="entry-dates mono muted">2021 – 2026</p>
@@ -134,9 +148,24 @@
             <p class="entry-org">Muğla Sıtkı Koçman Üniversitesi</p>
           </div>
         </li>
+        <li class="entry">
+          <p class="entry-dates mono muted">2016 – 2020</p>
+          <div>
+            <h4>Lise, Sayısal</h4>
+            <p class="entry-org">Merkez Atatürk Anadolu Lisesi <span class="muted">· Kahramanmaraş</span></p>
+            <ul class="entry-points">
+              <li>Mezuniyet notu: 85.3</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="entry-dates mono muted">2009 – 2012</p>
+          <div>
+            <h4>Özel yetenekli öğrenciler programı</h4>
+            <p class="entry-org">Kahramanmaraş Bilim ve Sanat Merkezi (BİLSEM)</p>
+          </div>
+        </li>
       </ul>
-
-      <p class="cv-link mono"><a href="assets/cv/fethiye-sari-cv-tr.pdf">Tüm ayrıntılar CV'mde ↓</a></p>
     </section>
   </main>
 </body>
