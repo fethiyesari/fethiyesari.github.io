@@ -101,5 +101,4 @@
   readColors();
   resize();
   window.addEventListener('resize', resize);
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', readColors);
 })();

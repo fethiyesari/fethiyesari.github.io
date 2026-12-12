@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --bg: #fffcfc;
   --hero-bg: #f1dce1;
@@ -19,23 +19,6 @@
 
   --page-pad: 44px;
   --max-width: 1040px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #191215;
-    --hero-bg: #2a1a20;
-    --text: #f3e7ea;
-    --text-hero: #e3cdd3;
-    --text-body: #c9b3b9;
-    --text-muted: #a08890;
-    --heading: #edb4c1;
-    --rule: #c97a8e;
-    --line: #36252b;
-    --accent: #e7a3b3;
-    --media-bg: #251a1e;
-    --media-frame: #5a3e47;
-  }
 }
 
 *,
